@@ -1,6 +1,6 @@
 # Playwright + TypeScript Test Automation Framework
 
-[![Playwright Tests](https://github.com/YOUR_USERNAME/playwright-ts-framework/actions/workflows/playwright.yml/badge.svg)](https://github.com/YOUR_USERNAME/playwright-ts-framework/actions/workflows/playwright.yml)
+[![Playwright Tests](https://github.com/trevbattaglia/playwright-ts-framework/actions/workflows/playwright.yml/badge.svg)](https://github.com/trevbattaglia/playwright-ts-framework/actions/workflows/playwright.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.5-blue.svg)](https://www.typescriptlang.org/)
 [![Playwright](https://img.shields.io/badge/Playwright-1.45-green.svg)](https://playwright.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -75,7 +75,7 @@ playwright-ts-framework/
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/playwright-ts-framework.git
+git clone https://github.com/trevbattaglia/playwright-ts-framework.git
 cd playwright-ts-framework
 
 # Install dependencies
